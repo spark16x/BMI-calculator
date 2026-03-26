@@ -5,11 +5,11 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=Edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
   
   <title>BMI</title>
   
 <link rel="stylesheet" href="style.css"/>
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
 <body>
@@ -17,8 +17,8 @@
     
     <form class="w-[300px] h-[300px] backdrop-blur-sm rounded-md border-zinc-800 border  " >
       <div class="form p-[20px] flex flex-col justify-center-safe items-center" >
-        <input type="number" class="w-[95%] h-[40px] p-[10px] text-white outline-none invalid:border-zinc-900 border"   required placeholder="Weigth (in kg)" />
-        <input type="number" class="h" required placeholder="height(in cm)" />
+        <input type="number" class="w w-[95%] h-[40px] p-[10px] text-white outline-none invalid:border-zinc-900 border"   required placeholder="Weigth (in kg)" />
+        <input type="number" class="h h-[40px] p-[10px] text-white outline-none invalid:border-zinc-900 border" required placeholder="height(in cm)" />
         
         <button type="submit">calcuate</button>
       </div>

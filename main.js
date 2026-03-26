@@ -1,5 +1,7 @@
 let form=document.querySelector('form'),
-result=document.querySelector('.result');
+result=document.querySelector('.result'),
+wInput=document.querySelector('.w'),
+hInput=document.querySelector('.h');
 
 function back() {
 result.hidden = true;
@@ -9,8 +11,8 @@ form.hidden = false;
 form.addEventListener('submit',(ev)=>{
   ev.preventDefault();
   
-  let w=document.querySelector('.w').value,
-  h=document.querySelector('.h').value,
+  let w=wInput.value,
+  h=hInput.value,
   bmi=w/(Math.pow(h/100,2)),remark,color;
   bmi=bmi.toFixed(2);
   
