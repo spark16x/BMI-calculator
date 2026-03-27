@@ -37,6 +37,5 @@ result.innerHTML=`<div class="wegth">Wegth : ${w} kg</div>
   <button onclick="back() " >Back</button>`;
   result.hidden=false;
   form.hidden=true;
-  console.log(bmi)
   
 })
